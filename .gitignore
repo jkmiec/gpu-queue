@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+nodes.json
+jobs/
+locks/
+heartbeat/
+status.json
+status.md
+*.log

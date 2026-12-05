@@ -1,0 +1,9 @@
+{
+  "bot": "Example Bot",
+  "name": "batch render 01",
+  "target": "GPU-NODE-1",
+  "priority": 5,
+  "est_minutes": 20,
+  "command": "& 'C:\\path\\to\\python.exe' 'C:\\jobs\\gen.py' --batch 1",
+  "working_dir": "C:\\Users\\me"
+}

@@ -1,0 +1,7 @@
+{
+  "broadcast": "192.0.2.255",
+  "nodes": [
+    {"name": "GPU-NODE-1", "worker": true, "tags": ["flux", "video"], "mac": "00:00:5E:00:53:01", "comfy": "http://127.0.0.1:8188"},
+    {"name": "GPU-NODE-2", "worker": true, "tags": ["train"]}
+  ]
+}
